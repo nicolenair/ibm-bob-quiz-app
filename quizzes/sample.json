@@ -1,0 +1,53 @@
+{
+  "title": "Tech & IBM Trivia",
+  "questions": [
+    {
+      "text": "Which IBM computer defeated world chess champion Garry Kasparov in 1997?",
+      "options": ["Watson", "Deep Blue", "Summit", "Blue Gene"],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "IBM Watson won which TV quiz show in 2011?",
+      "options": ["Who Wants to Be a Millionaire?", "Jeopardy!", "Wheel of Fortune", "The Price Is Right"],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "What does the \"EC2\" in Amazon EC2 stand for?",
+      "options": ["Elastic Compute Cloud", "Extended Cloud Compute", "Elastic Container Cluster", "Enterprise Cloud Core"],
+      "correct": 0,
+      "time": 20
+    },
+    {
+      "text": "Which HTTP status code means \"Not Found\"?",
+      "options": ["200", "301", "404", "500"],
+      "correct": 2,
+      "time": 10
+    },
+    {
+      "text": "Which data structure follows First-In, First-Out (FIFO) order?",
+      "options": ["Stack", "Queue", "Tree", "Hash map"],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "What is the decimal number 10 in binary?",
+      "options": ["1001", "1010", "1100", "1110"],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Which browser technology gives full-duplex communication over a single TCP connection?",
+      "options": ["WebSocket", "REST", "SMTP", "FTP"],
+      "correct": 0,
+      "time": 20
+    },
+    {
+      "text": "Carbon, in IBM's world, is best described as:",
+      "options": ["A quantum processor", "An open source design system", "A mainframe OS", "A database engine"],
+      "correct": 1,
+      "time": 15
+    }
+  ]
+}

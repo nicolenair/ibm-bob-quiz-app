@@ -1,0 +1,40 @@
+{
+  "title": "Quick Test Quiz",
+  "questions": [
+    {
+      "text": "Warm-up: which of these is a fruit?",
+      "options": ["Carrot", "Apple", "Potato", "Onion"],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "True or false: the Earth orbits the Sun.",
+      "options": ["True", "False"],
+      "correct": 0,
+      "time": 10
+    },
+    {
+      "text": "Speed round! What is 3 x 3?",
+      "options": ["6", "9", "12"],
+      "correct": 1,
+      "time": 5
+    },
+    {
+      "text": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Jupiter", "Saturn", "Mars"],
+      "correct": 3,
+      "time": 15
+    },
+    {
+      "text": "How many continents are there?",
+      "options": ["5", "6", "7", "8"],
+      "correct": 2
+    },
+    {
+      "text": "Which ocean is the largest?",
+      "options": ["Pacific", "Atlantic", "Indian", "Arctic"],
+      "correct": 0,
+      "time": 10
+    }
+  ]
+}

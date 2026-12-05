@@ -1,0 +1,23 @@
+[Unit]
+Description=IBM Quiz app
+After=network.target
+
+[Service]
+Type=simple
+User=quiz
+WorkingDirectory=/opt/quiz-app
+Environment=NODE_ENV=production
+Environment=PORT=3000
+# Set to the public URL players' phones will open (used in the QR code), e.g. http://1.2.3.4 or https://quiz.example.com
+Environment=PUBLIC_URL=http://CHANGE_ME
+ExecStart=/usr/bin/node server/index.js
+Restart=always
+RestartSec=2
+# Each websocket is a file descriptor; the default of 1024 is too close to 400 users + overhead.
+LimitNOFILE=65535
+NoNewPrivileges=true
+ProtectSystem=full
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
