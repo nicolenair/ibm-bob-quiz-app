@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Secrets and credentials (never commit these)
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.env
+.env.*
+!.env.example
+.aws/
+
+# Logs and runtime files
+logs/
+*.log
+npm-debug.log*
+*.pid
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+tmp.sh
